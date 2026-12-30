@@ -1,5 +1,5 @@
 {
-    "version": "0.8.0",
+    "version": "0.8.1",
     "description": "Launch AI coding agents, switch projects and manage sessions from PowerShell. Unsigned preview.",
     "homepage": "https://shellwave.org/cli",
     "license": "Apache-2.0",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ShellWaveOrg/ShellWave-CLI/releases/download/v0.8.0/ShellWave.CLI-0.8.0-x64.zip",
-            "hash": "f4504d1ca71845718fe6f3a500e90a94dad46ac6b7b68e5b02f06121b621843c"
+            "url": "https://github.com/ShellWaveOrg/ShellWave-CLI/releases/download/v0.8.1/ShellWave.CLI-0.8.1-x64.zip",
+            "hash": "929d3ccbefcf0d619326df3daacb2cd6225b6b7d92dd5127ad49b293d7524032"
         }
     },
     "bin": "shellwave.cmd",
